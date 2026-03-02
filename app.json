@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Shoot Em Down",
+    "slug": "shoot-em-down",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a1122"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.guntrisoft.shootemdown"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a1122"
+      },
+      "package": "com.example.shootemdown"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
